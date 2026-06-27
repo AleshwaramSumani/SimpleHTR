@@ -1,9 +1,15 @@
 data/words*
 data/words.txt
 src/__pycache__/
+__pycache__/
 notes/
 *.so
 *.pyc
+*.pyo
 .idea/
-dump/
 .vscode/
+dump/
+debug_words/
+venv/
+*.egg-info/
+.DS_Store
